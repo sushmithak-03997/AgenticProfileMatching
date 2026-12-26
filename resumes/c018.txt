@@ -1,0 +1,4 @@
+Name: Candidate 018
+Experience: 10 years
+Skills: Redux, SQL, GraphQL, Python, Docker
+Projects: Built a production application using Redux and SQL.

@@ -1,0 +1,4 @@
+Name: Candidate 087
+Experience: 6 years
+Skills: React, JavaScript, Kubernetes, TypeScript, Python
+Projects: Built a production application using React and JavaScript.

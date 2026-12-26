@@ -1,0 +1,4 @@
+Name: Candidate 059
+Experience: 8 years
+Skills: Java, Kubernetes, Redux, GraphQL, TypeScript
+Projects: Built a production application using Java and Kubernetes.

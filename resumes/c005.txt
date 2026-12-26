@@ -1,0 +1,4 @@
+Name: Candidate 005
+Experience: 3 years
+Skills: Redux, SQL, React, Docker, Kubernetes
+Projects: Built a production application using Redux and SQL.

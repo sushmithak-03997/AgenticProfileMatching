@@ -1,0 +1,12 @@
+langgraph
+langchain-core
+langchain-openai
+pydantic
+chromadb>=1.0
+numpy
+scikit-learn
+pyyaml
+nltk
+pypdf
+python-docx
+pymupdf

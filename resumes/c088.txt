@@ -1,0 +1,4 @@
+Name: Candidate 088
+Experience: 9 years
+Skills: JavaScript, React, TypeScript, Docker, Python
+Projects: Built a production application using JavaScript and React.

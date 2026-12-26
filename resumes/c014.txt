@@ -1,0 +1,4 @@
+Name: Candidate 014
+Experience: 6 years
+Skills: Docker, JavaScript, AWS, Redux, GraphQL
+Projects: Built a production application using Docker and JavaScript.

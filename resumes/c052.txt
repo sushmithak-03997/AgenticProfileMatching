@@ -1,0 +1,4 @@
+Name: Candidate 052
+Experience: 4 years
+Skills: Node.js, Kubernetes, React, Python, Redux
+Projects: Built a production application using Node.js and Kubernetes.

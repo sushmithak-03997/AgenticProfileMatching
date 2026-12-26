@@ -1,0 +1,4 @@
+Name: Candidate 047
+Experience: 7 years
+Skills: JavaScript, Docker, AWS, TypeScript, Redux
+Projects: Built a production application using JavaScript and Docker.

@@ -1,0 +1,4 @@
+Name: Candidate 048
+Experience: 0 years
+Skills: Docker, TypeScript, JavaScript, SQL, Java
+Projects: Built a production application using Docker and TypeScript.

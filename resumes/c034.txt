@@ -1,0 +1,4 @@
+Name: Candidate 034
+Experience: 7 years
+Skills: SQL, AWS, GraphQL, TypeScript, Java
+Projects: Built a production application using SQL and AWS.

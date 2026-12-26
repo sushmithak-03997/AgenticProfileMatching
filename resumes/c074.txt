@@ -1,0 +1,4 @@
+Name: Candidate 074
+Experience: 6 years
+Skills: JavaScript, Python, Kubernetes, Docker, Redux
+Projects: Built a production application using JavaScript and Python.

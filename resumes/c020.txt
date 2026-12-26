@@ -1,0 +1,4 @@
+Name: Candidate 020
+Experience: 2 years
+Skills: TypeScript, GraphQL, React, Node.js, Python
+Projects: Built a production application using TypeScript and GraphQL.

@@ -1,0 +1,4 @@
+Name: Candidate 029
+Experience: 0 years
+Skills: Docker, Kubernetes, TypeScript, GraphQL, Redux
+Projects: Built a production application using Docker and Kubernetes.

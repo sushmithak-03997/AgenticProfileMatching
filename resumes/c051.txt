@@ -1,0 +1,4 @@
+Name: Candidate 051
+Experience: 6 years
+Skills: React, Redux, TypeScript, Java, JavaScript
+Projects: Built a production application using React and Redux.

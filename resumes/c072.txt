@@ -1,0 +1,4 @@
+Name: Candidate 072
+Experience: 1 years
+Skills: Docker, AWS, Java, Python, TypeScript
+Projects: Built a production application using Docker and AWS.

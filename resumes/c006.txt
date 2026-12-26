@@ -1,0 +1,4 @@
+Name: Candidate 006
+Experience: 2 years
+Skills: React, Java, JavaScript, Python, Docker
+Projects: Built a production application using React and Java.

@@ -1,0 +1,4 @@
+Name: Candidate 082
+Experience: 0 years
+Skills: GraphQL, Java, JavaScript, Python, AWS
+Projects: Built a production application using GraphQL and Java.

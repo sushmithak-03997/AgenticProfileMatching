@@ -1,0 +1,4 @@
+Name: Candidate 073
+Experience: 0 years
+Skills: Node.js, TypeScript, Redux, Python, Java
+Projects: Built a production application using Node.js and TypeScript.

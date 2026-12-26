@@ -1,0 +1,4 @@
+Name: Candidate 078
+Experience: 0 years
+Skills: Node.js, TypeScript, Python, Redux, GraphQL
+Projects: Built a production application using Node.js and TypeScript.

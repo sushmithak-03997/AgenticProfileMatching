@@ -1,0 +1,4 @@
+Name: Candidate 056
+Experience: 2 years
+Skills: JavaScript, Java, Redux, React, GraphQL
+Projects: Built a production application using JavaScript and Java.

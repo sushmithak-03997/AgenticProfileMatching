@@ -1,0 +1,4 @@
+Name: Jane Mehta
+Experience: 4 years
+Skills: React, TypeScript, Redux
+Projects: Built a production application using React and TypeScript.

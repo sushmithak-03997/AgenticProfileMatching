@@ -1,0 +1,4 @@
+Name: Candidate 016
+Experience: 1 years
+Skills: Kubernetes, AWS, SQL, GraphQL, Java
+Projects: Built a production application using Kubernetes and AWS.

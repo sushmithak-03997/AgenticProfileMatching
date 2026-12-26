@@ -1,0 +1,4 @@
+Name: Candidate 064
+Experience: 6 years
+Skills: Python, Java, Node.js, GraphQL, JavaScript
+Projects: Built a production application using Python and Java.

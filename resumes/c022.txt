@@ -1,0 +1,4 @@
+Name: Candidate 022
+Experience: 2 years
+Skills: JavaScript, GraphQL, Docker, Java, Python
+Projects: Built a production application using JavaScript and GraphQL.

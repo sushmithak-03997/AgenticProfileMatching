@@ -1,0 +1,4 @@
+Name: Candidate 070
+Experience: 5 years
+Skills: Docker, Node.js, AWS, SQL, TypeScript
+Projects: Built a production application using Docker and Node.js.

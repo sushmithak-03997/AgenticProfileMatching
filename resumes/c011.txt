@@ -1,0 +1,4 @@
+Name: Candidate 011
+Experience: 3 years
+Skills: GraphQL, AWS, Python, Node.js, JavaScript
+Projects: Built a production application using GraphQL and AWS.

@@ -1,0 +1,4 @@
+Name: Candidate 031
+Experience: 9 years
+Skills: AWS, SQL, React, TypeScript, Redux
+Projects: Built a production application using AWS and SQL.

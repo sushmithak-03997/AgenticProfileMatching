@@ -1,0 +1,4 @@
+Name: Candidate 053
+Experience: 8 years
+Skills: Java, Node.js, SQL, AWS, Python
+Projects: Built a production application using Java and Node.js.

@@ -1,0 +1,4 @@
+Name: Candidate 021
+Experience: 1 years
+Skills: Kubernetes, Node.js, Docker, SQL, GraphQL
+Projects: Built a production application using Kubernetes and Node.js.

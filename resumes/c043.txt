@@ -1,0 +1,4 @@
+Name: Candidate 043
+Experience: 1 years
+Skills: Kubernetes, AWS, Redux, TypeScript, Node.js
+Projects: Built a production application using Kubernetes and AWS.

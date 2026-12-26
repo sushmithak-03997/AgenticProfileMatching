@@ -1,0 +1,4 @@
+Name: Candidate 013
+Experience: 8 years
+Skills: Kubernetes, GraphQL, Python, TypeScript, Java
+Projects: Built a production application using Kubernetes and GraphQL.

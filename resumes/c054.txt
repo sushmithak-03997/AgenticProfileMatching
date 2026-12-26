@@ -1,0 +1,4 @@
+Name: Candidate 054
+Experience: 10 years
+Skills: Docker, JavaScript, React, AWS, GraphQL
+Projects: Built a production application using Docker and JavaScript.

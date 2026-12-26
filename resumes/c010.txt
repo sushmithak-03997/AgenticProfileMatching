@@ -1,0 +1,4 @@
+Name: Candidate 010
+Experience: 9 years
+Skills: Redux, Java, Docker, AWS, GraphQL
+Projects: Built a production application using Redux and Java.

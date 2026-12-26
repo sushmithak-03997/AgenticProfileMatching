@@ -1,0 +1,4 @@
+Name: Candidate 002
+Experience: 0 years
+Skills: TypeScript, AWS, SQL, React, Node.js
+Projects: Built a production application using TypeScript and AWS.

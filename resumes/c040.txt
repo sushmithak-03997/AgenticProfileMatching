@@ -1,0 +1,4 @@
+Name: Candidate 040
+Experience: 3 years
+Skills: Node.js, SQL, Kubernetes, Redux, Docker
+Projects: Built a production application using Node.js and SQL.

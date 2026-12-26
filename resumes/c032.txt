@@ -1,0 +1,4 @@
+Name: Candidate 032
+Experience: 1 years
+Skills: JavaScript, Java, TypeScript, AWS, React
+Projects: Built a production application using JavaScript and Java.

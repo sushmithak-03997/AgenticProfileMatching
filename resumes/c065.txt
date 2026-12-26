@@ -1,0 +1,4 @@
+Name: Candidate 065
+Experience: 10 years
+Skills: TypeScript, Docker, GraphQL, AWS, Kubernetes
+Projects: Built a production application using TypeScript and Docker.

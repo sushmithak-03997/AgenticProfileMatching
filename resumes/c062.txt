@@ -1,0 +1,4 @@
+Name: Candidate 062
+Experience: 4 years
+Skills: AWS, SQL, Java, Redux, Node.js
+Projects: Built a production application using AWS and SQL.

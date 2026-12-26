@@ -1,0 +1,4 @@
+Name: Candidate 077
+Experience: 9 years
+Skills: React, Redux, TypeScript, Python, SQL
+Projects: Built a production application using React and Redux.

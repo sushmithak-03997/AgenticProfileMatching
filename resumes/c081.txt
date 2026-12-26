@@ -1,0 +1,4 @@
+Name: Candidate 081
+Experience: 4 years
+Skills: JavaScript, Node.js, Python, SQL, Redux
+Projects: Built a production application using JavaScript and Node.js.

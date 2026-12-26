@@ -1,0 +1,4 @@
+Name: Candidate 026
+Experience: 6 years
+Skills: JavaScript, Python, Redux, React, Kubernetes
+Projects: Built a production application using JavaScript and Python.

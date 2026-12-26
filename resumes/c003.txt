@@ -1,0 +1,4 @@
+Name: Candidate 003
+Experience: 1 years
+Skills: TypeScript, Docker, Redux, Kubernetes, Node.js
+Projects: Built a production application using TypeScript and Docker.

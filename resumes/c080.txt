@@ -1,0 +1,4 @@
+Name: Candidate 080
+Experience: 0 years
+Skills: Java, Node.js, TypeScript, JavaScript, Python
+Projects: Built a production application using Java and Node.js.

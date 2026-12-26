@@ -1,0 +1,4 @@
+Name: Candidate 039
+Experience: 10 years
+Skills: AWS, JavaScript, Kubernetes, Node.js, SQL
+Projects: Built a production application using AWS and JavaScript.

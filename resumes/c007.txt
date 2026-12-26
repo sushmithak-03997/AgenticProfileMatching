@@ -1,0 +1,4 @@
+Name: Candidate 007
+Experience: 1 years
+Skills: Java, TypeScript, SQL, Python, JavaScript
+Projects: Built a production application using Java and TypeScript.

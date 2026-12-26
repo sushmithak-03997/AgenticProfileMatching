@@ -1,0 +1,4 @@
+Name: Candidate 085
+Experience: 3 years
+Skills: GraphQL, Java, Docker, Redux, Python
+Projects: Built a production application using GraphQL and Java.

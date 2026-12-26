@@ -1,0 +1,4 @@
+Name: Candidate 030
+Experience: 1 years
+Skills: Node.js, TypeScript, Kubernetes, GraphQL, JavaScript
+Projects: Built a production application using Node.js and TypeScript.

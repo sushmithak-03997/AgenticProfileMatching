@@ -1,0 +1,4 @@
+Name: Candidate 042
+Experience: 7 years
+Skills: Python, GraphQL, Kubernetes, Node.js, AWS
+Projects: Built a production application using Python and GraphQL.

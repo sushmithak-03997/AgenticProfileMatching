@@ -1,0 +1,4 @@
+Name: Candidate 069
+Experience: 5 years
+Skills: Redux, Node.js, JavaScript, Docker, Java
+Projects: Built a production application using Redux and Node.js.

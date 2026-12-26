@@ -1,0 +1,4 @@
+Name: Candidate 079
+Experience: 0 years
+Skills: AWS, Java, Docker, Python, JavaScript
+Projects: Built a production application using AWS and Java.

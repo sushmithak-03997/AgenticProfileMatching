@@ -1,0 +1,4 @@
+Name: Candidate 019
+Experience: 9 years
+Skills: AWS, React, GraphQL, Kubernetes, JavaScript
+Projects: Built a production application using AWS and React.

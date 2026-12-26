@@ -1,0 +1,4 @@
+Name: Candidate 035
+Experience: 2 years
+Skills: GraphQL, Kubernetes, Redux, Python, TypeScript
+Projects: Built a production application using GraphQL and Kubernetes.

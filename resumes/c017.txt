@@ -1,0 +1,4 @@
+Name: Candidate 017
+Experience: 4 years
+Skills: TypeScript, Python, GraphQL, Kubernetes, React
+Projects: Built a production application using TypeScript and Python.

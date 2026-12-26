@@ -1,0 +1,4 @@
+Name: Candidate 027
+Experience: 8 years
+Skills: Java, AWS, SQL, Redux, JavaScript
+Projects: Built a production application using Java and AWS.

@@ -1,0 +1,4 @@
+Name: Candidate 076
+Experience: 4 years
+Skills: Python, React, JavaScript, Docker, TypeScript
+Projects: Built a production application using Python and React.

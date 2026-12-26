@@ -1,0 +1,4 @@
+Name: Candidate 068
+Experience: 2 years
+Skills: GraphQL, Node.js, TypeScript, Docker, Kubernetes
+Projects: Built a production application using GraphQL and Node.js.

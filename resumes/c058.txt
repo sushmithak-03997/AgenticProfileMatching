@@ -1,0 +1,4 @@
+Name: Candidate 058
+Experience: 10 years
+Skills: SQL, TypeScript, Java, React, AWS
+Projects: Built a production application using SQL and TypeScript.

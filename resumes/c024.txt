@@ -1,0 +1,4 @@
+Name: Candidate 024
+Experience: 2 years
+Skills: Docker, Node.js, JavaScript, TypeScript, SQL
+Projects: Built a production application using Docker and Node.js.

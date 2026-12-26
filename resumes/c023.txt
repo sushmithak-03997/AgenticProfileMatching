@@ -1,0 +1,4 @@
+Name: Candidate 023
+Experience: 10 years
+Skills: Docker, Java, Python, Kubernetes, AWS
+Projects: Built a production application using Docker and Java.

@@ -1,0 +1,4 @@
+Name: Candidate 090
+Experience: 5 years
+Skills: Python, GraphQL, React, Kubernetes, AWS
+Projects: Built a production application using Python and GraphQL.

@@ -1,0 +1,4 @@
+Name: Candidate 050
+Experience: 0 years
+Skills: AWS, JavaScript, Java, SQL, Redux
+Projects: Built a production application using AWS and JavaScript.

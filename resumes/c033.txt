@@ -1,0 +1,4 @@
+Name: Candidate 033
+Experience: 5 years
+Skills: Node.js, SQL, Docker, JavaScript, Python
+Projects: Built a production application using Node.js and SQL.

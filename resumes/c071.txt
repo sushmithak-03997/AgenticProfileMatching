@@ -1,0 +1,4 @@
+Name: Candidate 071
+Experience: 0 years
+Skills: React, AWS, Java, GraphQL, SQL
+Projects: Built a production application using React and AWS.

@@ -1,0 +1,4 @@
+Name: Candidate 067
+Experience: 2 years
+Skills: JavaScript, Redux, AWS, Kubernetes, Python
+Projects: Built a production application using JavaScript and Redux.

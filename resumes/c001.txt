@@ -1,0 +1,4 @@
+Name: Candidate 001
+Experience: 8 years
+Skills: AWS, JavaScript, Docker, React, TypeScript
+Projects: Built a production application using AWS and JavaScript.

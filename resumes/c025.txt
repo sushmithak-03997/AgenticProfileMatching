@@ -1,0 +1,4 @@
+Name: Candidate 025
+Experience: 9 years
+Skills: Node.js, Redux, Kubernetes, React, GraphQL
+Projects: Built a production application using Node.js and Redux.

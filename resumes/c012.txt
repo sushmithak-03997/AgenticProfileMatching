@@ -1,0 +1,4 @@
+Name: Candidate 012
+Experience: 5 years
+Skills: TypeScript, SQL, Python, Java, GraphQL
+Projects: Built a production application using TypeScript and SQL.

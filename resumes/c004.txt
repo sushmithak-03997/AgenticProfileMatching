@@ -1,0 +1,4 @@
+Name: Candidate 004
+Experience: 10 years
+Skills: Java, Docker, React, TypeScript, Node.js
+Projects: Built a production application using Java and Docker.

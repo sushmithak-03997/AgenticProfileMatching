@@ -1,0 +1,4 @@
+Name: Candidate 061
+Experience: 7 years
+Skills: Java, GraphQL, Kubernetes, React, TypeScript
+Projects: Built a production application using Java and GraphQL.

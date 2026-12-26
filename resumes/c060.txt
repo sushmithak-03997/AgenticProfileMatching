@@ -1,0 +1,4 @@
+Name: Candidate 060
+Experience: 1 years
+Skills: React, Node.js, Redux, Python, Kubernetes
+Projects: Built a production application using React and Node.js.

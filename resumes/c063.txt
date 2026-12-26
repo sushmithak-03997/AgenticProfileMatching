@@ -1,0 +1,4 @@
+Name: Candidate 063
+Experience: 8 years
+Skills: GraphQL, Java, Redux, Kubernetes, Node.js
+Projects: Built a production application using GraphQL and Java.

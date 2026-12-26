@@ -1,0 +1,4 @@
+Name: Candidate 075
+Experience: 1 years
+Skills: JavaScript, Java, Redux, GraphQL, AWS
+Projects: Built a production application using JavaScript and Java.

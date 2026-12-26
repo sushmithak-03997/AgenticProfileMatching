@@ -1,0 +1,4 @@
+Name: Candidate 008
+Experience: 8 years
+Skills: SQL, Kubernetes, Node.js, AWS, TypeScript
+Projects: Built a production application using SQL and Kubernetes.

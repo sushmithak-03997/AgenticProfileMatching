@@ -1,0 +1,4 @@
+Name: Candidate 066
+Experience: 1 years
+Skills: Node.js, Docker, TypeScript, Kubernetes, Python
+Projects: Built a production application using Node.js and Docker.

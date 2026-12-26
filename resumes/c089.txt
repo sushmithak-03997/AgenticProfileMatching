@@ -1,0 +1,4 @@
+Name: Candidate 089
+Experience: 2 years
+Skills: Node.js, Python, React, GraphQL, JavaScript
+Projects: Built a production application using Node.js and Python.

@@ -1,0 +1,4 @@
+Name: Candidate 057
+Experience: 7 years
+Skills: SQL, React, JavaScript, Kubernetes, Java
+Projects: Built a production application using SQL and React.

@@ -1,0 +1,4 @@
+Name: Candidate 083
+Experience: 8 years
+Skills: Python, React, Redux, SQL, Node.js
+Projects: Built a production application using Python and React.

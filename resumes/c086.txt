@@ -1,0 +1,4 @@
+Name: Candidate 086
+Experience: 5 years
+Skills: Node.js, AWS, Kubernetes, JavaScript, Docker
+Projects: Built a production application using Node.js and AWS.
